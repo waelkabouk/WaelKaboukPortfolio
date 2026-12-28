@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 
+import { openSplash } from './splash';
 import Topbar from './components/site/Topbar';
 import Hero from './components/site/Hero';
 import Research from './components/site/Research';
@@ -30,8 +31,15 @@ const useReveal = () => {
       },
       { rootMargin: '0px 0px -8% 0px', threshold: 0.01 }
     );
-    document.querySelectorAll('[data-rv]').forEach((el) => io.observe(el));
-    return () => io.disconnect();
+    // Hold the entrances until the splash has opened, or they would play behind it.
+    let live = true;
+    openSplash().then(() => {
+      if (live) document.querySelectorAll('[data-rv]').forEach((el) => io.observe(el));
+    });
+    return () => {
+      live = false;
+      io.disconnect();
+    };
   }, []);
 };
 
