@@ -81,29 +81,46 @@
         "alt": "Metal World sisteminin Arapça operasyon paneli; tüm rakamlar ve isimler bulanıklaştırılmış",
         "caption": "Rakamlar, müşteri isimleri ve tarihler bulanıklaştırılmıştır."
       },
+      "omeira": {
+        "name": "Omeira çevrimiçi mağaza",
+        "kind": "E-ticaret",
+        "summary": "Suudi bir salon ve spa markası için Arapça çevrimiçi mağaza; 329 ürünle yayına alındı. Müşteriler WhatsApp ile giriş yapıp kartla ödüyor, onaylı salonlar kendi fiyatlarını görüyor. Ödenen siparişler doğrudan operasyon sistemine geçiyor.",
+        "alt": "Omeira çevrimiçi mağazasının Arapça ana sayfası"
+      },
+      "recruitment": {
+        "name": "Al Rajhi işe alım platformu",
+        "kind": "Web · Üretken yapay zekâ",
+        "summary": "Al Rajhi Building and Construction için Arapça ve İngilizce işe alım sistemi. Gemini her CV'yi ilanla karşılaştırıp not taslağı çıkarıyor; İK, yalnızca kendi sektöründeki adayları puana göre sıralı görüyor ve kararı kendisi veriyor.",
+        "alt": "Al Rajhi işe alım platformunun Arapça başvurular sayfası: her adayın puanı, yapay zekâ notları ve durumu; iletişim bilgileri bulanıklaştırılmış",
+        "caption": "Demo verilerle gösterilmiştir."
+      },
+      "omeiraOps": {
+        "name": "Omeira operasyon sistemi",
+        "kind": "Operasyon · Depo",
+        "summary": "Omeira mağazasının arkasındaki, aynı veritabanını kullanan iç sistem. Çalışanlar barkod okutarak ürün teslim alıyor, taşıyor ve sipariş hazırlıyor; her ürünü raf haritasında buluyor ve siparişe dönüşen fiyat teklifleri gönderiyor.",
+        "alt": "Omeira operasyon sisteminin her raftaki parça sayısını gösteren Arapça depo haritası",
+        "caption": "Demo verilerle gösterilmiştir."
+      },
       "mwShop": {
         "name": "Metal World e-ticaret",
         "kind": "Web · Üretken yapay zekâ",
         "summary": "Kapı, pencere, korkuluk ve cepheler için Arapça ve İngilizce katalog; teklif talebi, danışmanlık randevusu ve bir ürünü mekânınızın fotoğrafına yerleştiren yapay zekâ destekli deneme özelliğiyle. İlk dört ayında 713 organik arama tıklaması.",
         "alt": "metalworld.co'nun İngilizce ana sayfası"
       },
-      "vehicles": {
-        "name": "Araç tespiti",
-        "kind": "Bilgisayarlı görü",
-        "summary": "Otoyol görüntülerinde gerçek zamanlı araç tespiti ve sayımı; tez için trafik izlemeyi araştırırken YOLO11 ve OpenCV ile geliştirildi.",
-        "alt": "Her aracın etrafında yeşil tespit kutusu bulunan otoyol görüntüsü"
+      "variants": {
+        "name": "Genetik varyant sınıflandırma",
+        "kind": "Makine öğrenmesi · Sağlık",
+        "summary": "DNA'daki küçük değişikliklerin çoğu zararsızdır, ancak bazıları hastalığa yol açar. Bu modeller dört gen panelinde hangisinin hangisi olduğunu tahmin ediyor. TEKNOFEST 2026'da liderliğini yaptığım ekibin modelleri, 1'in kusursuz olduğu F1 doğruluk ölçüsünde 0,89 ile 0,92 arasına ulaştı.",
+        "alt": "Görsel: DNA sarmalı üzerindeki büyüteç değişen tek bir harfi gösteriyor; sonuç ya sağlıklı bir kişi ya da bir sağlık uyarısı",
+        "caption": "Tek bir DNA değişikliği: zararlı mı?"
       },
-      "wtcapital": {
-        "name": "WT-Capital web sitesi",
-        "kind": "Web · CMS",
-        "summary": "WT-Capital şirket web sitesi: ürünler, hizmetler, kampanyalar, haberler ve etkinlikler; içerik müşteri tarafından Sanity'de düzenleniyor.",
-        "alt": "Ürün yelpazesini gösteren WT-Capital web sitesi: baharatlar, kuruyemişler ve tohumlar"
+      "alRajhiSite": {
+        "name": "Al Rajhi kurumsal web sitesi",
+        "summary": "Al Rajhi Building and Construction için Arapça ve İngilizce web sitesi: projeler, sektörler, kariyer ve yönetim paneli; her iş kolunun katkısını gösteren etkileşimli bir binayla."
       },
-      "meezah": {
-        "name": "Meezah web sitesi",
-        "kind": "Web · Müşteri",
-        "summary": "Meezah Marketing Services için Arapça web sitesi: hizmetler, projeler ve şirket bilgileri; trafiğe göre indekslenmiş bir PostgreSQL şeması üzerinde.",
-        "alt": "Meezah web sitesinin Arapça hizmetler sayfası"
+      "lfc": {
+        "name": "LFC Contracting web sitesi",
+        "summary": "Leoframe General Contracting için Arapça ve İngilizce web sitesi: iç tasarım, tadilat ve mobilya kataloğu; talepler WhatsApp üzerinden alınıyor."
       },
       "ordering": {
         "name": "Çok satıcılı sipariş uygulaması",
@@ -117,27 +134,17 @@
         "summary": "Güneş enerjisiyle çalışan sulama: toprak sensörleri ve bir Arduino, GSM üzerinden açılıp kapatılıyor ve izleniyor. Depo özel; talep üzerine anlatabilirim.",
         "alt": "Sulama kontrolcüsünün devre şeması: Arduino, GSM modülü, toprak sensörü ve pompa rölesi"
       },
-      "movies": {
-        "name": "Film incelemeleri",
-        "kind": "Web · API",
-        "summary": "Spring Boot API ve MongoDB ile film inceleme sitesi; React istemcisi sunucudan ayrı geliştirildi.",
-        "alt": "Bir film afişini ve fragmanını gösteren film inceleme sitesi"
+      "wtcapital": {
+        "name": "WT-Capital web sitesi",
+        "kind": "Web · CMS",
+        "summary": "WT-Capital şirket web sitesi: ürünler, hizmetler, kampanyalar, haberler ve etkinlikler; içerik müşteri tarafından Sanity'de düzenleniyor.",
+        "alt": "Ürün yelpazesini gösteren WT-Capital web sitesi: baharatlar, kuruyemişler ve tohumlar"
       },
-      "mentalHealth": {
-        "name": "Ruh sağlığı analizi",
-        "summary": "Anket verilerinden ruh sağlığı sonuçlarının tahmini; R'da SVM, yapay sinir ağı ve lojistik regresyon modellerinin karşılaştırılması."
-      },
-      "tekram": {
-        "name": "Tekram Telegram botu",
-        "summary": "Sakarya'daki öğrencilerin sorularını yanıtlayan çok dilli Telegram botu."
-      },
-      "library": {
-        "name": "Kütüphane yönetim sistemi",
-        "summary": "MERN yığını üzerinde kitap envanteri, üyeler ve ödünç verme; Docker ile dağıtıldı."
-      },
-      "befit": {
-        "name": "BeFit kontrol paneli",
-        "summary": "Dubai'deki BeFit akademisinin futbol sahaları için iki dilli rezervasyon paneli."
+      "meezah": {
+        "name": "Meezah web sitesi",
+        "kind": "Web · Müşteri",
+        "summary": "Meezah Marketing Services için Arapça web sitesi: hizmetler, projeler ve şirket bilgileri; trafiğe göre indekslenmiş bir PostgreSQL şeması üzerinde.",
+        "alt": "Meezah web sitesinin Arapça hizmetler sayfası"
       }
     }
   },
@@ -226,15 +233,6 @@
           "0,89–0,92 F1 skoruna ulaştık ve PDR aşamasına yükseldik (PPR %90, PDR %89)."
         ]
       },
-      "hsgf": {
-        "title": "Hibrit Anlamsal Yönetişim Çerçevesi (HSGF)",
-        "org": "Bağımsız araştırma, kavram kanıtı",
-        "points": [
-          "Takipçiler örtülme (occlusion) durumunda kimlikleri karıştırır. HSGF, yerel bir görü-dil modeli olan Florence-2'den alınan dil özniteliklerini (\"gümüş sedan\") kullanarak hatalı iz birleştirmelerini denetler ve veto eder.",
-          "İşlem hattı: takip için YOLO11 ve OC-SORT, öznitelikler için Florence-2, vektör deposu olarak LanceDB.",
-          "Çevrimdışı testlerde kimlik çakışmalarını tespit eden, çalışan bir kavram kanıtı."
-        ]
-      },
       "thesis": {
         "title": "Sanal Bağlam İstifleme",
         "org": "Çok kameralı araç takibi üzerine yüksek lisans tezi, Sakarya Üniversitesi",
@@ -308,7 +306,7 @@
     "groups": {
       "vision": {
         "name": "Bilgisayarlı görü",
-        "items": ["OpenCV", "YOLO11", "ByteTrack", "OC-SORT", "Çoklu nesne takibi", "Florence-2 (görü-dil modeli)"]
+        "items": ["OpenCV", "YOLO11", "ByteTrack", "Çoklu nesne takibi"]
       },
       "ml": {
         "name": "Makine öğrenmesi",
@@ -316,7 +314,7 @@
       },
       "llm": {
         "name": "LLM ve bilgi erişimi",
-        "items": ["LangChain", "LangGraph", "Erişimle zenginleştirilmiş üretim (RAG)", "FAISS", "LanceDB"]
+        "items": ["LangChain", "LangGraph", "Erişimle zenginleştirilmiş üretim (RAG)", "FAISS"]
       },
       "web": {
         "name": "Web ve backend",

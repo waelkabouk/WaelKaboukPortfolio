@@ -81,29 +81,46 @@
         "alt": "Operations dashboard of the Metal World system in Arabic, with all figures and names blurred",
         "caption": "Figures, client names and dates are blurred."
       },
+      "omeira": {
+        "name": "Omeira online store",
+        "kind": "E-commerce",
+        "summary": "Arabic online store for a Saudi salon and spa brand, launched with 329 products. Customers sign in by WhatsApp and pay by card, and approved salons see their own prices. Paid orders go straight to the operations system.",
+        "alt": "Homepage of the Omeira online store in Arabic"
+      },
+      "recruitment": {
+        "name": "Al Rajhi recruitment platform",
+        "kind": "Web · Generative AI",
+        "summary": "Bilingual recruitment system for Al Rajhi Building and Construction. Gemini compares each CV with the job and drafts notes; HR sees applicants ranked by score, limited to their own sector, and makes the decision.",
+        "alt": "Applications page of the Al Rajhi recruitment platform in Arabic: scores, AI notes and status for each applicant, with contact details blurred",
+        "caption": "Shown with demo data."
+      },
+      "omeiraOps": {
+        "name": "Omeira operations system",
+        "kind": "Operations · Warehouse",
+        "summary": "The internal system behind the Omeira store, on the same database. Staff receive, move and pick stock by scanning barcodes, find every product on a shelf map, and send price proposals that turn into orders.",
+        "alt": "Warehouse map of the Omeira operations system in Arabic, showing how many pieces each shelf holds",
+        "caption": "Shown with demo data."
+      },
       "mwShop": {
         "name": "Metal World e-commerce",
         "kind": "Web · Generative AI",
         "summary": "Arabic and English catalogue for doors, windows, railings and facades, with quote requests, consultation booking and an AI try-on that places a product in a photo of your space. 713 organic search clicks in its first four months.",
         "alt": "Homepage of metalworld.co in English"
       },
-      "vehicles": {
-        "name": "Vehicle detection",
-        "kind": "Computer vision",
-        "summary": "Real-time vehicle detection and counting on highway footage, built with YOLO11 and OpenCV while exploring traffic monitoring for the thesis.",
-        "alt": "Highway footage with a green detection box around every car"
+      "variants": {
+        "name": "Genetic variant classification",
+        "kind": "Machine learning · Health",
+        "summary": "Small changes in DNA are usually harmless, but some cause disease. These models predict which is which, across four gene panels. I led the team at TEKNOFEST 2026, where they reached 0.89 to 0.92 F1, a measure of accuracy where 1 is perfect.",
+        "alt": "Illustration: a magnifying glass over a DNA strand shows one changed letter, leading to either a healthy person or a health warning",
+        "caption": "One DNA change: harmless or harmful?"
       },
-      "wtcapital": {
-        "name": "WT-Capital website",
-        "kind": "Web · CMS",
-        "summary": "Company website for WT-Capital: products, services, promotions, news and events, edited by the client in Sanity.",
-        "alt": "WT-Capital website showing its product range: spices, nuts and seeds"
+      "alRajhiSite": {
+        "name": "Al Rajhi corporate website",
+        "summary": "Arabic and English website for Al Rajhi Building and Construction: projects, sectors, careers and an admin panel, with an interactive building that shows what each line of work contributes."
       },
-      "meezah": {
-        "name": "Meezah website",
-        "kind": "Web · Client",
-        "summary": "Arabic website for Meezah Marketing Services: services, projects and company information, on a PostgreSQL schema indexed for traffic.",
-        "alt": "Services page of the Meezah website in Arabic"
+      "lfc": {
+        "name": "LFC Contracting website",
+        "summary": "Arabic and English website for Leoframe General Contracting: interior design, fit-out and a furniture catalogue, with enquiries by WhatsApp."
       },
       "ordering": {
         "name": "Multi-vendor ordering app",
@@ -117,27 +134,17 @@
         "summary": "Irrigation that runs on solar power: soil sensors and an Arduino, switched and monitored over GSM. The repository is private; I can walk through it on request.",
         "alt": "Circuit diagram of the irrigation controller: Arduino, GSM module, soil sensor and pump relay"
       },
-      "movies": {
-        "name": "Movie reviews",
-        "kind": "Web · API",
-        "summary": "Movie review site with a Spring Boot API and MongoDB, and a React client developed separately from the server.",
-        "alt": "Movie review site showing a film poster and its trailer"
+      "wtcapital": {
+        "name": "WT-Capital website",
+        "kind": "Web · CMS",
+        "summary": "Company website for WT-Capital: products, services, promotions, news and events, edited by the client in Sanity.",
+        "alt": "WT-Capital website showing its product range: spices, nuts and seeds"
       },
-      "mentalHealth": {
-        "name": "Mental health analysis",
-        "summary": "Predicting mental health consequences from survey data, comparing SVM, neural network and logistic regression models in R."
-      },
-      "tekram": {
-        "name": "Tekram Telegram bot",
-        "summary": "Multilingual Telegram bot that answers questions for students in Sakarya."
-      },
-      "library": {
-        "name": "Library management system",
-        "summary": "Book inventory, members and lending on the MERN stack, deployed with Docker."
-      },
-      "befit": {
-        "name": "BeFit control panel",
-        "summary": "Bilingual reservation panel for football pitches at the BeFit academy in Dubai."
+      "meezah": {
+        "name": "Meezah website",
+        "kind": "Web · Client",
+        "summary": "Arabic website for Meezah Marketing Services: services, projects and company information, on a PostgreSQL schema indexed for traffic.",
+        "alt": "Services page of the Meezah website in Arabic"
       }
     }
   },
@@ -226,15 +233,6 @@
           "Reached 0.89 to 0.92 F1 and advanced to the PDR stage (PPR 90%, PDR 89%)."
         ]
       },
-      "hsgf": {
-        "title": "Hybrid Semantic-Governance Framework (HSGF)",
-        "org": "Independent research, proof-of-concept",
-        "points": [
-          "Trackers swap identities under occlusion. HSGF uses language attributes (\"silver sedan\") from a local vision-language model, Florence-2, to audit and veto wrong track merges.",
-          "Pipeline: YOLO11 and OC-SORT for tracking, Florence-2 for attributes, LanceDB as the vector store.",
-          "Working proof-of-concept that detects identity conflicts in offline tests."
-        ]
-      },
       "thesis": {
         "title": "Virtual Context Stacking",
         "org": "MSc thesis on multi-camera vehicle tracking, Sakarya University",
@@ -308,7 +306,7 @@
     "groups": {
       "vision": {
         "name": "Computer vision",
-        "items": ["OpenCV", "YOLO11", "ByteTrack", "OC-SORT", "Multi-object tracking", "Florence-2 (vision-language model)"]
+        "items": ["OpenCV", "YOLO11", "ByteTrack", "Multi-object tracking"]
       },
       "ml": {
         "name": "Machine learning",
@@ -316,7 +314,7 @@
       },
       "llm": {
         "name": "LLM and retrieval",
-        "items": ["LangChain", "LangGraph", "Retrieval-augmented generation (RAG)", "FAISS", "LanceDB"]
+        "items": ["LangChain", "LangGraph", "Retrieval-augmented generation (RAG)", "FAISS"]
       },
       "web": {
         "name": "Web and backend",

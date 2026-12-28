@@ -41,80 +41,69 @@ export const thesis = {
 // Text: content:work.projects.<id>.{name, kind, summary, alt, caption}
 // linkType 'github' reads "Code on GitHub"; 'site' reads "Visit <site>".
 // Stack entries are product names; { term } entries are words, from content:work.terms.
-const metalWorld = [
+// alRajhi: true marks the entries that SHOW_AL_RAJHI hides.
+const shown = (p) => SHOW_AL_RAJHI || !p.alRajhi;
+
+// The pinned index, in order. Six rows at most.
+export const workItems = [
   {
     id: 'mwOps',
+    alRajhi: true,
     stack: ['React', 'TanStack Start', 'Supabase', 'Recharts'],
     image: '/work/mw-oms.webp',
     hasCaption: true,
     rtl: true,
   },
   {
+    id: 'omeira',
+    stack: ['Next.js', 'TypeScript', 'PostgreSQL', 'Moyasar'],
+    image: '/work/omeira.webp',
+    rtl: true,
+    link: 'https://www.omeira.co/',
+    linkType: 'site',
+    site: 'omeira.co',
+  },
+  {
+    id: 'recruitment',
+    alRajhi: true,
+    stack: ['React', 'TypeScript', 'Supabase', 'Gemini API'],
+    image: '/work/recruitment.webp',
+    hasCaption: true,
+    rtl: true,
+  },
+  {
+    id: 'omeiraOps',
+    stack: ['Next.js', 'TypeScript', 'PostgreSQL', 'Drizzle ORM'],
+    image: '/work/omeira-ops.webp',
+    hasCaption: true,
+    rtl: true,
+  },
+  {
     id: 'mwShop',
+    alRajhi: true,
     stack: ['Next.js', 'TypeScript', 'Supabase', 'Gemini API'],
     image: '/work/mw-site.webp',
     link: 'https://www.metalworld.co/en',
     linkType: 'site',
     site: 'metalworld.co',
   },
-];
+  {
+    id: 'variants',
+    stack: ['Python', 'Random Forest', 'Extra Trees'],
+    image: '/work/gene-variants.webp',
+    hasCaption: true,
+  },
+].filter(shown);
 
-const openWork = [
-  {
-    id: 'vehicles',
-    stack: ['Python', 'YOLO11', 'OpenCV'],
-    image: '/work/vehicles.webp',
-    link: 'https://github.com/waelkabouk/virtual-context-multi-camera-tracking',
-    linkType: 'github',
-  },
-  {
-    id: 'wtcapital',
-    stack: ['Next.js', 'Sanity'],
-    image: '/work/wtcapital.webp',
-    link: 'https://github.com/waelkabouk/wt-capital',
-    linkType: 'github',
-  },
-  {
-    id: 'meezah',
-    stack: ['Next.js', 'PostgreSQL'],
-    image: '/work/meezah.webp',
-    rtl: true,
-    link: 'https://www.meezahsa.com/',
-    linkType: 'site',
-    site: 'meezahsa.com',
-  },
-  {
-    id: 'ordering',
-    stack: ['Flutter', 'Express'],
-    image: '/work/ordering.webp',
-    link: 'https://github.com/waelkabouk/multi-vendor-genie-store-cross-platform',
-    linkType: 'github',
-  },
-  {
-    id: 'irrigation',
-    stack: ['Arduino', 'GSM', { term: 'sensors' }],
-    image: '/work/irrigation.webp',
-  },
-  {
-    id: 'movies',
-    stack: ['Spring Boot', 'MongoDB', 'React'],
-    image: '/work/movies.webp',
-    link: 'https://github.com/waelkabouk/movies_api',
-    linkType: 'github',
-  },
-];
-
-// Six rows at most in the pinned index; the rest go to the plain list.
-const ordered = [...(SHOW_AL_RAJHI ? metalWorld : []), ...openWork];
-export const workItems = ordered.slice(0, 6);
-
+// The plain list under the index, in order.
 export const otherProjects = [
-  ...ordered.slice(6),
-  { id: 'mentalHealth', link: 'https://github.com/mertcd/Mental-Health-Analysis', linkType: 'github' },
-  { id: 'tekram', link: 'https://github.com/waelkabouk/tekram_bot', linkType: 'github' },
-  { id: 'library', link: 'https://github.com/waelkabouk/kitabi-kitabuk-frontend', linkType: 'github' },
-  { id: 'befit', link: 'https://github.com/waelkabouk/befit-control-panel', linkType: 'github' },
-];
+  { id: 'alRajhiSite', alRajhi: true },
+  { id: 'lfc', link: 'https://www.lfc-contracting.com/', linkType: 'site', site: 'lfc-contracting.com' },
+  { id: 'ordering', link: 'https://github.com/waelkabouk/multi-vendor-genie-store-cross-platform', linkType: 'github' },
+  { id: 'irrigation' },
+  { id: 'wtcapital', link: 'https://github.com/waelkabouk/wt-capital', linkType: 'github' },
+  { id: 'meezah', link: 'https://www.meezahsa.com/', linkType: 'site', site: 'meezahsa.com' },
+].filter(shown);
 
 // ---------------------------------------------------------------- path
 // Text: content:path.places.<id>.{place, text, alt, caption}
@@ -145,7 +134,6 @@ export const cvGroups = [
     anchor: 'research-roles', // #research is the thesis section
     items: [
       { id: 'teknofest', start: '2026' },
-      { id: 'hsgf', start: '2024', end: null },
       { id: 'thesis', start: '2023-10', end: '2025-09' },
     ],
   },
