@@ -6,22 +6,11 @@
   },
   "about": {
     "title": "About",
-    "intro": "I'm an AI systems architect based in Riyadh. I work on computer vision and LLM-based systems.",
-    "alRajhi": "At Al Rajhi Building and Construction (CEO Office), I head the Operations Management Sector. I built Metal World's operations management system, which manages 170+ client contracts across 15 factories and 7 showrooms, and its e-commerce platform.",
-    "thesis": "My MSc thesis at Sakarya University proposed a single-pass method for multi-camera vehicle tracking, published in July 2025. Since 2023 I have also built web applications for clients through InnoMerx.",
-    "open": "I'm open to conversations about AI in industry, computer vision and research collaboration.",
-    "figures": {
-      "consistency": {
-        "label": "Cross-view identity consistency",
-        "value": "81.3%",
-        "what": "cross-view identity consistency in the MSc thesis"
-      },
-      "speed": {
-        "label": "Speed",
-        "value": "30 FPS",
-        "what": "on standard hardware, one pass for every camera"
-      }
-    }
+    "intro": "I design AI systems and build the software around them, so that people can use them in their everyday work.",
+    "alRajhi": "I lead operations management at Al Rajhi Building and Construction, where I also build the systems its teams work with.",
+    "innomerx": "Through InnoMerx, I build web applications for clients and develop AI agents.",
+    "thesis": "My research background is in computer vision. I hold an MSc in Software Engineering and have published work on tracking vehicles across cameras.",
+    "open": "I'm open to conversations about AI in industry, computer vision and research collaboration."
   },
   "research": {
     "title": "Virtual Context Stacking",
@@ -39,7 +28,7 @@
       },
       "tracked": {
         "tab": "Tracked",
-        "text": "A detector and ByteTrack run once on the composite, with no re-identification network. In the thesis, with YOLO11, that held 81.3% cross-view identity consistency at 30 FPS.",
+        "text": "A detector and ByteTrack run once on the composite, with no re-identification network. In the thesis, with YOLO11, that held up to 81.3% cross-view identity consistency at 30 FPS.",
         "caption": "Detections on the composite frame, as the tool shows them."
       }
     },
@@ -55,7 +44,7 @@
       "consistency": {
         "label": "Cross-view identity consistency",
         "value": "81.3%",
-        "what": "cross-view identity consistency"
+        "what": "best cross-view identity consistency in the thesis"
       },
       "speed": {
         "label": "Speed",
@@ -89,7 +78,7 @@
       "recruitment": {
         "name": "Al Rajhi recruitment platform",
         "kind": "Web · Generative AI",
-        "summary": "Bilingual recruitment system for Al Rajhi Building and Construction. Gemini compares each CV with the job and drafts notes; HR sees applicants ranked by score, limited to their own sector, and makes the decision.",
+        "summary": "Bilingual recruitment system for Al Rajhi Building and Construction. AI compares each CV with the job and drafts notes; HR sees applicants ranked by score, limited to their own sector, and makes the decision.",
         "alt": "Applications page of the Al Rajhi recruitment platform in Arabic: scores, AI notes and status for each applicant, with contact details blurred"
       },
       "omeiraOps": {
@@ -103,6 +92,12 @@
         "kind": "Web · Generative AI",
         "summary": "Arabic and English catalogue for doors, windows, railings and facades, with quote requests, consultation booking and an AI try-on that places a product in a photo of your space. 713 organic search clicks in its first four months.",
         "alt": "Homepage of metalworld.co in English"
+      },
+      "innomerxHq": {
+        "name": "InnoMerx HQ",
+        "kind": "LLM · Multi-agent",
+        "summary": "An AI office I built for InnoMerx: 28 LLM agents in seven teams, shown working in a live 3D office. A CEO agent splits each goal between department heads, who pass the work to specialists, and all of them share one memory. The picture shows a demo run.",
+        "alt": "InnoMerx HQ dashboard: a 3D office with seven coloured team rooms around a shared brain, and a task board listing ten running tasks"
       },
       "variants": {
         "name": "Genetic variant classification",
@@ -229,13 +224,22 @@
           "Reached 0.89 to 0.92 F1 and advanced to the PDR stage (PPR 90%, PDR 89%)."
         ]
       },
+      "hsgf": {
+        "title": "Hybrid Semantic-Governance Framework",
+        "org": "Independent research · proof of concept",
+        "points": [
+          "Trackers can swap vehicle identities when one hides another. This framework uses described attributes, such as \"silver sedan\", to check each track merge and veto wrong ones.",
+          "OC-SORT and YOLO11 track the vehicles; a vision-language model running locally supplies the attributes.",
+          "The veto detects identity conflicts in offline tests."
+        ]
+      },
       "thesis": {
         "title": "Virtual Context Stacking",
         "org": "MSc thesis on multi-camera vehicle tracking, Sakarya University",
         "points": [
           "Multi-camera tracking usually needs geometric calibration and a heavy re-identification network. I normalised regions from every camera into one composite frame, so a single pass tracks across all views: one pipeline instead of N.",
           "YOLO11 and ByteTrack, with no explicit re-identification network.",
-          "81.3% cross-view identity consistency at 30 FPS on standard hardware.",
+          "Up to 81.3% cross-view identity consistency at 30 FPS on standard hardware.",
           "Published at the 3rd International Ankara Scientific Research and Innovation Congress (July 2025). Advisor: Prof. Dr. Ahmet Özmen."
         ]
       },
@@ -279,7 +283,7 @@
         "title": "Virtual Context-Based Multi-Camera Vehicle Tracking",
         "venue": "3rd International Ankara Scientific Research and Innovation Congress",
         "location": "Ankara, Turkey",
-        "summary": "Proposes Virtual Context Stacking: regions from every camera are normalised into one composite frame, so one YOLO11 and ByteTrack pass tracks vehicles across views with no calibration and no re-identification network. 81.3% cross-view identity consistency at 30 FPS on standard hardware."
+        "summary": "Proposes Virtual Context Stacking: regions from every camera are normalised into one composite frame, so one YOLO11 and ByteTrack pass tracks vehicles across views with no calibration and no re-identification network. Up to 81.3% cross-view identity consistency at 30 FPS on standard hardware."
       },
       "heart": {
         "title": "Integrating Demographic and Clinical Features in Heart Attack Prediction using Machine Learning Models",

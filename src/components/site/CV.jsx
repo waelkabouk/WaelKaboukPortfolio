@@ -52,7 +52,13 @@ const CV = () => {
             <div className="cv-group" key={g.id} id={g.anchor || g.id} data-rv>
               <h3 className="h3">{t(`cv.groups.${g.id}`)}</h3>
               {g.items.map((e) => (
-                <Item key={e.id} {...entry('roles', e)} />
+                <Item key={e.id} {...entry('roles', e)}>
+                  {e.link && (
+                    <a className="link pdf small" href={e.link} target="_blank" rel="noopener noreferrer">
+                      {t('common:actions.visitSite', { site: e.site })}
+                    </a>
+                  )}
+                </Item>
               ))}
             </div>
           ) : null

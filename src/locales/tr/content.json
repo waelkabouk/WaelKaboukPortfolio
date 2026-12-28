@@ -6,22 +6,11 @@
   },
   "about": {
     "title": "Hakkımda",
-    "intro": "Riyad'da yaşayan bir yapay zekâ sistem mimarıyım. Bilgisayarlı görü ve LLM tabanlı sistemler üzerinde çalışıyorum.",
-    "alRajhi": "Al Rajhi Building and Construction'da (CEO Ofisi) Operasyon Yönetimi Sektörü'nü yönetiyorum. Metal World'ün 15 fabrika ve 7 showroom genelinde 170'ten fazla müşteri sözleşmesini yöneten operasyon yönetim sistemini ve e-ticaret platformunu geliştirdim.",
-    "thesis": "Sakarya Üniversitesi'ndeki yüksek lisans tezimde çok kameralı araç takibi için tek geçişli bir yöntem önerdim; çalışma Temmuz 2025'te yayımlandı. 2023'ten beri InnoMerx aracılığıyla müşteriler için web uygulamaları da geliştiriyorum.",
-    "open": "Endüstride yapay zekâ, bilgisayarlı görü ve araştırma iş birliği üzerine konuşmalara açığım.",
-    "figures": {
-      "consistency": {
-        "label": "Kameralar arası kimlik tutarlılığı",
-        "value": "%81,3",
-        "what": "yüksek lisans tezinde kameralar arası kimlik tutarlılığı"
-      },
-      "speed": {
-        "label": "Hız",
-        "value": "30 FPS",
-        "what": "standart donanımda, tüm kameralar için tek geçiş"
-      }
-    }
+    "intro": "Yapay zekâ sistemleri tasarlıyor ve insanların bunları günlük işlerinde kullanabilmesi için çevrelerindeki yazılımı geliştiriyorum.",
+    "alRajhi": "Al Rajhi Building and Construction'da operasyon yönetimine liderlik ediyor, ekiplerin kullandığı sistemleri de geliştiriyorum.",
+    "innomerx": "InnoMerx aracılığıyla müşteriler için web uygulamaları geliştiriyor, yapay zekâ ajanları üzerinde de çalışıyorum.",
+    "thesis": "Araştırma geçmişim bilgisayarlı görü alanında. Yazılım mühendisliği yüksek lisansım ve araçların kameralar arasında takibi üzerine yayımlanmış bir çalışmam var.",
+    "open": "Endüstride yapay zekâ, bilgisayarlı görü ve araştırma iş birliği üzerine konuşmalara açığım."
   },
   "research": {
     "title": "Sanal Bağlam İstifleme",
@@ -39,7 +28,7 @@
       },
       "tracked": {
         "tab": "Takip",
-        "text": "Bir dedektör ve ByteTrack, yeniden tanımlama ağı olmadan birleşik kare üzerinde bir kez çalışır. Tezde YOLO11 ile bu yaklaşım, 30 FPS'de %81,3 kameralar arası kimlik tutarlılığını korudu.",
+        "text": "Bir dedektör ve ByteTrack, yeniden tanımlama ağı olmadan birleşik kare üzerinde bir kez çalışır. Tezde YOLO11 ile bu yaklaşım, 30 FPS'de %81,3'e varan kameralar arası kimlik tutarlılığı sağladı.",
         "caption": "Aracın gösterdiği haliyle birleşik karedeki tespitler."
       }
     },
@@ -55,7 +44,7 @@
       "consistency": {
         "label": "Kameralar arası kimlik tutarlılığı",
         "value": "%81,3",
-        "what": "kameralar arası kimlik tutarlılığı"
+        "what": "tezdeki en yüksek kameralar arası kimlik tutarlılığı"
       },
       "speed": {
         "label": "Hız",
@@ -89,7 +78,7 @@
       "recruitment": {
         "name": "Al Rajhi işe alım platformu",
         "kind": "Web · Üretken yapay zekâ",
-        "summary": "Al Rajhi Building and Construction için Arapça ve İngilizce işe alım sistemi. Gemini her CV'yi ilanla karşılaştırıp not taslağı çıkarıyor; İK, yalnızca kendi sektöründeki adayları puana göre sıralı görüyor ve kararı kendisi veriyor.",
+        "summary": "Al Rajhi Building and Construction için Arapça ve İngilizce işe alım sistemi. Yapay zekâ her CV'yi ilanla karşılaştırıp not taslağı çıkarıyor; İK, yalnızca kendi sektöründeki adayları puana göre sıralı görüyor ve kararı kendisi veriyor.",
         "alt": "Al Rajhi işe alım platformunun Arapça başvurular sayfası: her adayın puanı, yapay zekâ notları ve durumu; iletişim bilgileri bulanıklaştırılmış"
       },
       "omeiraOps": {
@@ -103,6 +92,12 @@
         "kind": "Web · Üretken yapay zekâ",
         "summary": "Kapı, pencere, korkuluk ve cepheler için Arapça ve İngilizce katalog; teklif talebi, danışmanlık randevusu ve bir ürünü mekânınızın fotoğrafına yerleştiren yapay zekâ destekli deneme özelliğiyle. İlk dört ayında 713 organik arama tıklaması.",
         "alt": "metalworld.co'nun İngilizce ana sayfası"
+      },
+      "innomerxHq": {
+        "name": "InnoMerx HQ",
+        "kind": "LLM · Çoklu ajan",
+        "summary": "InnoMerx için geliştirdiğim yapay zekâ ofisi: yedi ekipte 28 LLM ajanı, canlı bir 3B ofiste çalışırken görülüyor. CEO ajanı her hedefi bölüm yöneticilerine dağıtıyor, onlar da işi uzmanlara aktarıyor; hepsi tek bir ortak belleği kullanıyor. Görselde bir demo çalıştırması var.",
+        "alt": "InnoMerx HQ paneli: ortak belleğin çevresinde yedi renkli ekip odası bulunan 3B ofis ve çalışan on görevi listeleyen görev panosu"
       },
       "variants": {
         "name": "Genetik varyant sınıflandırma",
@@ -229,13 +224,22 @@
           "0,89–0,92 F1 skoruna ulaştık ve PDR aşamasına yükseldik (PPR %90, PDR %89)."
         ]
       },
+      "hsgf": {
+        "title": "Hibrit Semantik Yönetişim Çerçevesi (HSGF)",
+        "org": "Bağımsız araştırma · kavram kanıtı",
+        "points": [
+          "Bir araç diğerini kapattığında takip sistemleri araç kimliklerini karıştırabilir. Bu çerçeve, \"gümüş sedan\" gibi tanımlanmış özellikleri kullanarak her iz birleştirmesini denetler ve yanlış olanları reddeder.",
+          "Araçları OC-SORT ve YOLO11 takip eder; özellikleri yerelde çalışan bir görsel-dil modeli sağlar.",
+          "Ret mekanizması, çevrimdışı testlerde kimlik çakışmalarını tespit eder."
+        ]
+      },
       "thesis": {
         "title": "Sanal Bağlam İstifleme",
         "org": "Çok kameralı araç takibi üzerine yüksek lisans tezi, Sakarya Üniversitesi",
         "points": [
           "Çok kameralı takip genellikle geometrik kalibrasyon ve ağır bir yeniden tanımlama ağı gerektirir. Her kameradaki bölgeleri normalize ederek tek bir birleşik karede topladım; böylece tek geçiş tüm görüntülerde takip yapıyor: N yerine tek bir işlem hattı.",
           "Açık bir yeniden tanımlama ağı olmadan YOLO11 ve ByteTrack.",
-          "Standart donanımda 30 FPS'de %81,3 kameralar arası kimlik tutarlılığı.",
+          "Standart donanımda 30 FPS'de %81,3'e varan kameralar arası kimlik tutarlılığı.",
           "3. Uluslararası Ankara Bilimsel Araştırma ve İnovasyon Kongresi'nde yayımlandı (Temmuz 2025). Danışman: Prof. Dr. Ahmet Özmen."
         ]
       },
@@ -279,7 +283,7 @@
         "title": "Virtual Context-Based Multi-Camera Vehicle Tracking",
         "venue": "3rd International Ankara Scientific Research and Innovation Congress",
         "location": "Ankara, Türkiye",
-        "summary": "Sanal Bağlam İstifleme yöntemini önerir: her kameradaki bölgeler normalize edilerek tek bir birleşik karede toplanır; böylece tek bir YOLO11 ve ByteTrack geçişi, kalibrasyon ve yeniden tanımlama ağı olmadan araçları görüntüler arasında takip eder. Standart donanımda 30 FPS'de %81,3 kameralar arası kimlik tutarlılığı."
+        "summary": "Sanal Bağlam İstifleme yöntemini önerir: her kameradaki bölgeler normalize edilerek tek bir birleşik karede toplanır; böylece tek bir YOLO11 ve ByteTrack geçişi, kalibrasyon ve yeniden tanımlama ağı olmadan araçları görüntüler arasında takip eder. Standart donanımda 30 FPS'de %81,3'e varan kameralar arası kimlik tutarlılığı."
       },
       "heart": {
         "title": "Integrating Demographic and Clinical Features in Heart Attack Prediction using Machine Learning Models",

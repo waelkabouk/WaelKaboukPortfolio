@@ -28,7 +28,8 @@ export const navLinks = ['research', 'work', 'experience', 'contact'];
 export const thesis = {
   paper:
     'https://drive.google.com/file/d/1R-k0rVyTdPN6vgjZaunwp33kpHB1W3i9/view?usp=sharing',
-  code: 'https://github.com/waelkabouk/virtual-context-multi-camera-tracking',
+  // The tag holds the code behind the thesis results; the main branch is version 2.
+  code: 'https://github.com/waelkabouk/virtual-context-multi-camera-tracking/tree/v1.0-thesis',
   steps: ['cameras', 'frame', 'tracked'],
   cams: [
     { id: 'cam1', src: '/thesis/cam1.jpg' },
@@ -47,6 +48,27 @@ const shown = (p) => SHOW_AL_RAJHI || !p.alRajhi;
 // The pinned index, in order. Six rows at most.
 export const workItems = [
   {
+    id: 'innomerxHq',
+    stack: ['React', 'TypeScript', 'Three.js', 'Node.js'],
+    image: '/work/innomerx-hq.webp',
+  },
+  {
+    id: 'recruitment',
+    alRajhi: true,
+    stack: ['React', 'TypeScript', 'Supabase', 'LLM API'],
+    image: '/work/recruitment.webp',
+    rtl: true,
+  },
+  {
+    id: 'mwShop',
+    alRajhi: true,
+    stack: ['Next.js', 'TypeScript', 'Supabase', 'LLM API'],
+    image: '/work/mw-site.webp',
+    link: 'https://www.metalworld.co/en',
+    linkType: 'site',
+    site: 'metalworld.co',
+  },
+  {
     id: 'mwOps',
     alRajhi: true,
     stack: ['React', 'TanStack Start', 'Supabase', 'Recharts'],
@@ -63,36 +85,16 @@ export const workItems = [
     site: 'omeira.co',
   },
   {
-    id: 'recruitment',
-    alRajhi: true,
-    stack: ['React', 'TypeScript', 'Supabase', 'Gemini API'],
-    image: '/work/recruitment.webp',
-    rtl: true,
-  },
-  {
     id: 'omeiraOps',
     stack: ['Next.js', 'TypeScript', 'PostgreSQL', 'Drizzle ORM'],
     image: '/work/omeira-ops.webp',
     rtl: true,
   },
-  {
-    id: 'mwShop',
-    alRajhi: true,
-    stack: ['Next.js', 'TypeScript', 'Supabase', 'Gemini API'],
-    image: '/work/mw-site.webp',
-    link: 'https://www.metalworld.co/en',
-    linkType: 'site',
-    site: 'metalworld.co',
-  },
-  {
-    id: 'variants',
-    stack: ['Python', 'Random Forest', 'Extra Trees'],
-    image: '/work/gene-variants.webp',
-  },
 ].filter(shown);
 
 // The plain list under the index, in order.
 export const otherProjects = [
+  { id: 'variants' },
   { id: 'alRajhiSite', alRajhi: true },
   { id: 'lfc', link: 'https://www.lfc-contracting.com/', linkType: 'site', site: 'lfc-contracting.com' },
   { id: 'ordering', link: 'https://github.com/waelkabouk/multi-vendor-genie-store-cross-platform', linkType: 'github' },
@@ -121,7 +123,7 @@ export const cvGroups = [
     id: 'industry',
     items: [
       ...(SHOW_AL_RAJHI ? [alRajhi] : []),
-      { id: 'innomerx', start: '2023-10', end: null },
+      { id: 'innomerx', start: '2023-10', end: null, link: 'https://www.innomerx.com/', site: 'innomerx.com' },
       { id: 'kyber', start: '2023-01', end: '2023-06' },
     ],
   },
@@ -130,6 +132,7 @@ export const cvGroups = [
     anchor: 'research-roles', // #research is the thesis section
     items: [
       { id: 'teknofest', start: '2026' },
+      { id: 'hsgf', start: '2025' },
       { id: 'thesis', start: '2023-10', end: '2025-09' },
     ],
   },

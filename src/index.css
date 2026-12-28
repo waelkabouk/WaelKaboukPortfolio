@@ -168,10 +168,6 @@ main [id] { scroll-margin-top: 64px; }
 .sheet-about h2 { margin-bottom: 32px; }
 .sheet-about p + p { margin-top: 1.1em; }
 .sheet-about p:first-of-type { font-weight: 500; }
-.figures { margin-top: 56px; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
-.figures dd { margin: 0; }
-.figures .num { font-family: var(--serif); font-size: var(--t-h2); line-height: 1; letter-spacing: -0.02em; }
-.figures .what { margin-top: 10px; font-size: var(--t-small); color: var(--paper-muted); }
 
 .stage {
   position: sticky; top: 12px; height: calc(100svh - 24px);
@@ -554,7 +550,7 @@ html:lang(ar) {
   --sans: var(--arabic);
 }
 html:lang(ar) body { line-height: 1.75; }
-:lang(ar) :is(.h-display, .h2, .h3, .figures .num, .research-figs .num, .langs .w, .path-row .pl, .cv-row .t, .wordmark) { letter-spacing: 0; }
+:lang(ar) :is(.h-display, .h2, .h3, .research-figs .num, .langs .w, .path-row .pl, .cv-row .t, .wordmark) { letter-spacing: 0; }
 :lang(ar) :is(.h-display, .h2) { font-weight: 500; }
 :lang(ar) .h-display { line-height: 1.2; }
 :lang(ar) .h2 { line-height: 1.35; }

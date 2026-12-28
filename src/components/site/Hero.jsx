@@ -3,8 +3,6 @@ import TraceMark from './TraceMark';
 import LanguageSwitcher from './LanguageSwitcher';
 import { SHOW_AL_RAJHI, mailto } from '../../constants/site';
 
-const FIGURES = ['consistency', 'speed'];
-
 // Hero: the split stage. Left, a paper sheet set like a printed card, then the
 // About text on the same sheet. Right, the portrait stays put while the sheet scrolls.
 const Hero = () => {
@@ -53,18 +51,10 @@ const Hero = () => {
             <div data-rv style={{ '--i': 1 }}>
               <p>{t('about.intro')}</p>
               {SHOW_AL_RAJHI && <p>{t('about.alRajhi')}</p>}
+              <p>{t('about.innomerx')}</p>
               <p>{t('about.thesis')}</p>
               <p>{t('about.open')}</p>
             </div>
-            <dl className="figures" data-rv style={{ '--i': 2 }}>
-              {FIGURES.map((f) => (
-                <div key={f}>
-                  <dt className="sr-only">{t(`about.figures.${f}.label`)}</dt>
-                  <dd className="num">{t(`about.figures.${f}.value`)}</dd>
-                  <dd className="what">{t(`about.figures.${f}.what`)}</dd>
-                </div>
-              ))}
-            </dl>
           </div>
         </section>
       </div>
