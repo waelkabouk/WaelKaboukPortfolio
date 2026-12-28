@@ -71,10 +71,12 @@ const Hero = () => {
 
       <div className="stage">
         <img
-          src="/wael.png"
+          src="/wael-1200.webp"
+          srcSet="/wael-800.webp 800w, /wael-1200.webp 1200w, /wael-1800.webp 1800w"
+          sizes="(max-width: 900px) max(100vw, 44vh), max(50vw, 100vh)"
           alt={t('hero.portraitAlt')}
-          width="2048"
-          height="2048"
+          width="1800"
+          height="1800"
           fetchpriority="high"
         />
         <div className="stage-bar">
