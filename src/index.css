@@ -307,7 +307,6 @@ main [id] { scroll-margin-top: 64px; }
   position: absolute; inset: 0; width: 100%; height: 100%;
   object-fit: contain; object-position: 50% 50%;
 }
-.work-pic figcaption { position: absolute; inset-inline-start: 8%; bottom: 28px; font-size: var(--t-small); color: var(--muted); }
 
 .others { padding: var(--gap-section) var(--edge) 0; display: grid; grid-template-columns: 38fr 62fr; gap: 40px; }
 .others ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 40px 48px; }
@@ -330,7 +329,6 @@ main [id] { scroll-margin-top: 64px; }
   .work-active { max-width: 60ch; }
   .work-active p:not(.stack) { font-size: var(--t-small); line-height: 1.5; }
   .work-index { display: none; }
-  .work-pic figcaption { inset-inline-start: 12px; bottom: 12px; }
 }
 /* Short screens (landscape phones, cramped windows): keep picture beside text, tighter */
 @media (max-height: 640px) {

@@ -78,8 +78,7 @@
         "name": "Metal World operasyon sistemi",
         "kind": "Operasyon · Gösterge paneli",
         "summary": "Metal World'ün müşteri sözleşmelerini satıştan montaja kadar takip eden iç sistem. 15 fabrika ve 7 showroom genelinde 170'ten fazla sözleşmeyi yönetiyor.",
-        "alt": "Metal World sisteminin Arapça operasyon paneli; tüm rakamlar ve isimler bulanıklaştırılmış",
-        "caption": "Rakamlar, müşteri isimleri ve tarihler bulanıklaştırılmıştır."
+        "alt": "Metal World sisteminin Arapça operasyon paneli; tüm rakamlar ve isimler bulanıklaştırılmış"
       },
       "omeira": {
         "name": "Omeira çevrimiçi mağaza",
@@ -91,15 +90,13 @@
         "name": "Al Rajhi işe alım platformu",
         "kind": "Web · Üretken yapay zekâ",
         "summary": "Al Rajhi Building and Construction için Arapça ve İngilizce işe alım sistemi. Gemini her CV'yi ilanla karşılaştırıp not taslağı çıkarıyor; İK, yalnızca kendi sektöründeki adayları puana göre sıralı görüyor ve kararı kendisi veriyor.",
-        "alt": "Al Rajhi işe alım platformunun Arapça başvurular sayfası: her adayın puanı, yapay zekâ notları ve durumu; iletişim bilgileri bulanıklaştırılmış",
-        "caption": "Demo verilerle gösterilmiştir."
+        "alt": "Al Rajhi işe alım platformunun Arapça başvurular sayfası: her adayın puanı, yapay zekâ notları ve durumu; iletişim bilgileri bulanıklaştırılmış"
       },
       "omeiraOps": {
         "name": "Omeira operasyon sistemi",
         "kind": "Operasyon · Depo",
         "summary": "Omeira mağazasının arkasındaki, aynı veritabanını kullanan iç sistem. Çalışanlar barkod okutarak ürün teslim alıyor, taşıyor ve sipariş hazırlıyor; her ürünü raf haritasında buluyor ve siparişe dönüşen fiyat teklifleri gönderiyor.",
-        "alt": "Omeira operasyon sisteminin her raftaki parça sayısını gösteren Arapça depo haritası",
-        "caption": "Demo verilerle gösterilmiştir."
+        "alt": "Omeira operasyon sisteminin her raftaki parça sayısını gösteren Arapça depo haritası"
       },
       "mwShop": {
         "name": "Metal World e-ticaret",
@@ -111,8 +108,7 @@
         "name": "Genetik varyant sınıflandırma",
         "kind": "Makine öğrenmesi · Sağlık",
         "summary": "DNA'daki küçük değişikliklerin çoğu zararsızdır, ancak bazıları hastalığa yol açar. Bu modeller dört gen panelinde hangisinin hangisi olduğunu tahmin ediyor. TEKNOFEST 2026'da liderliğini yaptığım ekibin modelleri, 1'in kusursuz olduğu F1 doğruluk ölçüsünde 0,89 ile 0,92 arasına ulaştı.",
-        "alt": "Görsel: DNA sarmalı üzerindeki büyüteç değişen tek bir harfi gösteriyor; sonuç ya sağlıklı bir kişi ya da bir sağlık uyarısı",
-        "caption": "Tek bir DNA değişikliği: zararlı mı?"
+        "alt": "Görsel: DNA sarmalı üzerindeki büyüteç değişen tek bir harfi gösteriyor; sonuç ya sağlıklı bir kişi ya da bir sağlık uyarısı"
       },
       "alRajhiSite": {
         "name": "Al Rajhi kurumsal web sitesi",

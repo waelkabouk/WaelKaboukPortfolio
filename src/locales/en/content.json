@@ -78,8 +78,7 @@
         "name": "Metal World operations system",
         "kind": "Operations · Dashboard",
         "summary": "Internal system for tracking Metal World's client contracts from sale to installation. It manages 170+ contracts across 15 factories and 7 showrooms.",
-        "alt": "Operations dashboard of the Metal World system in Arabic, with all figures and names blurred",
-        "caption": "Figures, client names and dates are blurred."
+        "alt": "Operations dashboard of the Metal World system in Arabic, with all figures and names blurred"
       },
       "omeira": {
         "name": "Omeira online store",
@@ -91,15 +90,13 @@
         "name": "Al Rajhi recruitment platform",
         "kind": "Web · Generative AI",
         "summary": "Bilingual recruitment system for Al Rajhi Building and Construction. Gemini compares each CV with the job and drafts notes; HR sees applicants ranked by score, limited to their own sector, and makes the decision.",
-        "alt": "Applications page of the Al Rajhi recruitment platform in Arabic: scores, AI notes and status for each applicant, with contact details blurred",
-        "caption": "Shown with demo data."
+        "alt": "Applications page of the Al Rajhi recruitment platform in Arabic: scores, AI notes and status for each applicant, with contact details blurred"
       },
       "omeiraOps": {
         "name": "Omeira operations system",
         "kind": "Operations · Warehouse",
         "summary": "The internal system behind the Omeira store, on the same database. Staff receive, move and pick stock by scanning barcodes, find every product on a shelf map, and send price proposals that turn into orders.",
-        "alt": "Warehouse map of the Omeira operations system in Arabic, showing how many pieces each shelf holds",
-        "caption": "Shown with demo data."
+        "alt": "Warehouse map of the Omeira operations system in Arabic, showing how many pieces each shelf holds"
       },
       "mwShop": {
         "name": "Metal World e-commerce",
@@ -111,8 +108,7 @@
         "name": "Genetic variant classification",
         "kind": "Machine learning · Health",
         "summary": "Small changes in DNA are usually harmless, but some cause disease. These models predict which is which, across four gene panels. I led the team at TEKNOFEST 2026, where they reached 0.89 to 0.92 F1, a measure of accuracy where 1 is perfect.",
-        "alt": "Illustration: a magnifying glass over a DNA strand shows one changed letter, leading to either a healthy person or a health warning",
-        "caption": "One DNA change: harmless or harmful?"
+        "alt": "Illustration: a magnifying glass over a DNA strand shows one changed letter, leading to either a healthy person or a health warning"
       },
       "alRajhiSite": {
         "name": "Al Rajhi corporate website",

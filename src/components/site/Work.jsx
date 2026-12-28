@@ -102,7 +102,6 @@ const Work = () => {
             {workItems.map((w, i) => (
               <figure key={w.id} className="work-pic" data-on={i <= active ? '1' : '0'} data-rtl={w.rtl ? '1' : undefined}>
                 <img src={w.image} alt={text(w.id, 'alt')} />
-                {w.hasCaption && <figcaption>{text(w.id, 'caption')}</figcaption>}
               </figure>
             ))}
           </div>

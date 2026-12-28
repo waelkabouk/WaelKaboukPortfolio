@@ -38,7 +38,7 @@ export const thesis = {
 };
 
 // ---------------------------------------------------------------- work
-// Text: content:work.projects.<id>.{name, kind, summary, alt, caption}
+// Text: content:work.projects.<id>.{name, kind, summary, alt}
 // linkType 'github' reads "Code on GitHub"; 'site' reads "Visit <site>".
 // Stack entries are product names; { term } entries are words, from content:work.terms.
 // alRajhi: true marks the entries that SHOW_AL_RAJHI hides.
@@ -51,7 +51,6 @@ export const workItems = [
     alRajhi: true,
     stack: ['React', 'TanStack Start', 'Supabase', 'Recharts'],
     image: '/work/mw-oms.webp',
-    hasCaption: true,
     rtl: true,
   },
   {
@@ -68,14 +67,12 @@ export const workItems = [
     alRajhi: true,
     stack: ['React', 'TypeScript', 'Supabase', 'Gemini API'],
     image: '/work/recruitment.webp',
-    hasCaption: true,
     rtl: true,
   },
   {
     id: 'omeiraOps',
     stack: ['Next.js', 'TypeScript', 'PostgreSQL', 'Drizzle ORM'],
     image: '/work/omeira-ops.webp',
-    hasCaption: true,
     rtl: true,
   },
   {
@@ -91,7 +88,6 @@ export const workItems = [
     id: 'variants',
     stack: ['Python', 'Random Forest', 'Extra Trees'],
     image: '/work/gene-variants.webp',
-    hasCaption: true,
   },
 ].filter(shown);
 
