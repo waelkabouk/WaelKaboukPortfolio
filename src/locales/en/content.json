@@ -46,9 +46,9 @@
     "cams": {
       "cam1": "Camera one: a roundabout with shops at dusk",
       "cam2": "Camera two: the same street from a second angle",
-      "cam3": "Camera three: a car park and road, with the selected region marked in blue"
+      "cam3": "Camera three: a car park and road beside a lit restaurant"
     },
-    "compositeAlt": "The composite frame with detection boxes drawn around cars",
+    "compositeAlt": "The composite frame with a coloured box and ID number on each tracked vehicle",
     "passes_one": "<num>{{count}}</num> pass for every camera",
     "passes_other": "<num>{{count}}</num> passes, one per camera",
     "figures": {

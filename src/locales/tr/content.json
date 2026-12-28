@@ -46,9 +46,9 @@
     "cams": {
       "cam1": "Birinci kamera: akşam alacasında dükkânlarla çevrili bir dönel kavşak",
       "cam2": "İkinci kamera: aynı cadde, ikinci bir açıdan",
-      "cam3": "Üçüncü kamera: bir otopark ve yol; seçilen bölge maviyle işaretli"
+      "cam3": "Üçüncü kamera: ışıklı bir restoranın yanında otopark ve yol"
     },
-    "compositeAlt": "Araçların etrafına tespit kutuları çizilmiş birleşik kare",
+    "compositeAlt": "Takip edilen her araçta renkli bir kutu ve kimlik numarası bulunan birleşik kare",
     "passes_one": "<num>{{count}}</num> geçiş, tüm kameralar için",
     "passes_other": "<num>{{count}}</num> geçiş, her kamera için bir tane",
     "figures": {

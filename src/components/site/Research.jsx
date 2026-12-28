@@ -76,7 +76,7 @@ const Research = () => {
           const p = LAYOUT[current][i];
           return (
             <div key={cam.id} className="frame" style={{ '--x': p.x, '--y': p.y, '--s': p.s }}>
-              <img src={cam.src} alt={t(`research.cams.${cam.id}`)} width="960" height="565" loading="lazy" />
+              <img src={cam.src} alt={t(`research.cams.${cam.id}`)} width="1272" height="712" loading="lazy" />
             </div>
           );
         })}
@@ -84,8 +84,8 @@ const Research = () => {
           className="composite"
           src="/thesis/composite.jpg"
           alt={t('research.compositeAlt')}
-          width="1298"
-          height="286"
+          width="2412"
+          height="580"
           loading="lazy"
         />
         <p className="passes" aria-live="polite">
